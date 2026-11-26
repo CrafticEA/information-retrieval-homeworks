@@ -1,0 +1,35 @@
+{
+  "version": 2,
+  "selection": "Preprocessing, components and parameters selected on 800 development queries with nested 3-fold validation; only the same components' weights refitted on all 1000 permitted training queries after validation",
+  "validation_config_sha256": "02191b084057de5e5b72f8591998f0acea6a28a299dd0c4dc3f544d2b8c90da6",
+  "train_ndcg": 0.6365294057694607,
+  "components": [
+    {
+      "weight": 1.0,
+      "spec": {
+        "kind": "bm25f",
+        "mode": "char",
+        "k1": 2.0,
+        "b": 0.4,
+        "title_weight": 4.0,
+        "bt": 0.5
+      }
+    },
+    {
+      "weight": 0.4,
+      "spec": {
+        "kind": "focus",
+        "mode": "content",
+        "column": 1
+      }
+    },
+    {
+      "weight": 0.6,
+      "spec": {
+        "kind": "prox",
+        "mode": "lemma",
+        "column": 3
+      }
+    }
+  ]
+}
