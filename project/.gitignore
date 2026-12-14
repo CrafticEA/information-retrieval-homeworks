@@ -1,0 +1,9 @@
+/.venv/
+/data/
+/cache/
+/artifacts/
+__pycache__/
+.ipynb_checkpoints/
+*.pt
+/submission.csv
+*.log
